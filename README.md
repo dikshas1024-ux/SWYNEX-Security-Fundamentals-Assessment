@@ -49,4 +49,4 @@ Screenshots demonstrating the testing process and successful lab completion are 
 
 ## 9. Conclusion
 
-Successfully completed the assigned PortSwigger SQL Injection lab and gained practical knowledge of identifying and understanding web application vulnerabilities.
+Successfully completed the assigned PortSwigger SQL Injection lab and gained practical knowledge of identifying and understanding web application vulnerabilities. 
